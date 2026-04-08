@@ -1,0 +1,33 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDE1F7"/>
+      <stop offset="1" stop-color="#F8FBFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <g opacity="0.45" stroke="#B0CCE6" stroke-width="5">
+    <path d="M90 72L130 142L90 212H10L-30 142L10 72H90Z"/>
+    <path d="M288 498L340 588L288 678H184L132 588L184 498H288Z"/>
+    <path d="M1040 84L1102 192L1040 300H916L854 192L916 84H1040Z"/>
+    <path d="M164 336L196 392L164 448H100L68 392L100 336H164Z"/>
+    <path d="M820 324L852 380L820 436H756L724 380L756 324H820Z"/>
+  </g>
+  <g opacity="0.28" fill="#9CC6E3">
+    <rect x="800" y="82" width="180" height="160"/>
+    <rect x="932" y="160" width="130" height="120"/>
+    <rect x="664" y="250" width="132" height="110"/>
+    <rect x="845" y="274" width="176" height="140"/>
+  </g>
+  <text x="278" y="188" fill="#5A86A9" font-family="Arial, sans-serif" font-size="98" font-weight="300">HOSPITAL</text>
+  <text x="204" y="320" fill="white" font-family="Arial, sans-serif" font-size="98" font-weight="800">MANAGEMENT</text>
+  <text x="356" y="442" fill="white" font-family="Arial, sans-serif" font-size="98" font-weight="800">SYSTEM</text>
+  <g transform="translate(805 252) rotate(18 140 110)">
+    <path d="M0 146L192 22L330 132L138 256L0 146Z" fill="#49B7F2"/>
+    <path d="M62 0H300C318 0 332 14 332 32V178H30V32C30 14 44 0 62 0Z" fill="#63C7FA"/>
+    <rect x="58" y="26" width="246" height="120" rx="10" fill="#2C80B7"/>
+    <path d="M30 178H332L280 236H84L30 178Z" fill="#6ECBF9"/>
+    <path d="M80 50H188M80 72H220M80 94H190M202 112H254" stroke="#BCEBFF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M1000 700L1200 520V700H1000Z" fill="#5B5555"/>
+</svg>

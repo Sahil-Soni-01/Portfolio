@@ -1,0 +1,34 @@
+SAHIL SONI
+Fresher Developer
+
+Email: sahilsoni8672@gmail.com
+LinkedIn: https://www.linkedin.com/in/sahil-soni-75a063319/
+
+CAREER OBJECTIVE
+Seeking an opportunity to begin my career as a developer where I can apply my skills, learn from real projects, and grow in frontend development, programming, and software design.
+
+SKILLS
+- HTML
+- CSS
+- JavaScript
+- React
+- Python
+- C++
+- Responsive Design
+- Problem Solving
+
+PROJECTS
+1. Python Based Chess Game
+- Built logic for chess movement, turn handling, and interactive gameplay.
+
+2. Hangman Game {Guess The Word} in C++
+- Implemented a console-based word guessing game using loops, conditions, and strings.
+
+3. Car Selling Website
+- Designed a responsive interface for browsing vehicles and pricing information.
+
+4. Maze Runner Game
+- Built movement and navigation rules for a maze-based game experience.
+
+5. Hospital Management System
+- Organized records and workflow handling for a structured management system.
